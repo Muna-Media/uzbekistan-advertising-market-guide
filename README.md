@@ -1,45 +1,75 @@
-# Uzbekistan Advertising & Marketing Market Guide (Open Reference)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+    <img src="docs/readme/banner-light.svg" width="820" alt="Uzbekistan Advertising & Marketing Market Guide — Muna Media">
+  </picture>
+</p>
 
-A structured, machine-readable knowledge base covering advertising channels, regulatory basics, media planning workflows, and agency tender checklists in the Republic of Uzbekistan.
+<h3 align="center">Structured, machine-readable reference for advertising, media buying, compliance, and agency tenders in Uzbekistan.</h3>
 
-Maintained by **[Muna Media](https://munaagency.com/)** (Tashkent, Uzbekistan). All materials are public-reference guides without confidential client data.
+<p align="center">
+  <a href="https://munaagency.com/"><img src="docs/readme/badge-muna.svg" alt="Maintainer: Muna Media"></a>
+  <a href="#what-is-in-this-repository"><img src="docs/readme/badge-guides.svg" alt="Guides: 8 Playbooks"></a>
+  <a href="data/advertising-formats.json"><img src="docs/readme/badge-json.svg" alt="Data: JSON + llms.txt"></a>
+  <a href="LICENSE"><img src="docs/readme/badge-license.svg" alt="License: CC BY 4.0"></a>
+</p>
 
-## Contents
+<p align="center">
+  <strong>
+    <a href="guides/ooh-advertising-uzbekistan.md">OOH &amp; LED</a> &nbsp;·&nbsp;
+    <a href="guides/influencer-marketing-uzbekistan.md">Influencers</a> &nbsp;·&nbsp;
+    <a href="guides/telegram-advertising-uzbekistan.md">Telegram</a> &nbsp;·&nbsp;
+    <a href="guides/digital-and-paid-media-uzbekistan.md">Paid Media</a> &nbsp;·&nbsp;
+    <a href="guides/seo-aeo-geo-uzbekistan.md">SEO / GEO</a> &nbsp;·&nbsp;
+    <a href="guides/law-on-advertising-zru-776-checklist.md">ZRU-776</a> &nbsp;·&nbsp;
+    <a href="https://github.com/Muna-Media/uzbekistan-marketing-calculators">Calculators</a>
+  </strong>
+</p>
 
-| Topic | File | Summary |
-|---|---|---|
-| Out-of-Home (OOH) & LED | [`guides/ooh-advertising-uzbekistan.md`](guides/ooh-advertising-uzbekistan.md) | Formats (LED, billboards, transit, indoor), booking lead times, verification & Law on Advertising basics |
-| Influencer Marketing (KOL) | [`guides/influencer-marketing-uzbekistan.md`](guides/influencer-marketing-uzbekistan.md) | Instagram, Telegram & YouTube vetting metrics, fake-view/bot audit signals, briefing & reporting |
-| Paid Media & Digital | [`guides/digital-and-paid-media-uzbekistan.md`](guides/digital-and-paid-media-uzbekistan.md) | Meta, Google, Telegram Ads & YouTube setup, Open-Book media buying boundaries, attribution |
-| SEO, AEO & GEO | [`guides/seo-aeo-geo-uzbekistan.md`](guides/seo-aeo-geo-uzbekistan.md) | Multilingual search (UZ Latin / RU / EN), Google + Yandex discovery, AI search citation readiness |
-| Agency Tender / RFP Checklist | [`guides/tender-checklist-uzbekistan.md`](guides/tender-checklist-uzbekistan.md) | How procurement and marketing teams structure briefs, evaluate bids, and compare agency pricing |
-| Structured Formats Dataset | [`data/advertising-formats.json`](data/advertising-formats.json) | Machine-readable JSON schema of advertising channels, typical KPIs, and planning lead times |
-| Ecosystem Directory | [`data/ecosystem-directory.json`](data/ecosystem-directory.json) | Structured entity map of specialized Muna Media domains and services |
-| Law on Advertising (ZRU-776) | [`guides/law-on-advertising-zru-776-checklist.md`](guides/law-on-advertising-zru-776-checklist.md) | Pre-launch compliance checklist (Uzbek language, finance, pharma, promos) |
-| Telegram Advertising Guide | [`guides/telegram-advertising-uzbekistan.md`](guides/telegram-advertising-uzbekistan.md) | Direct placements vs. Telegram Ads, UTM taxonomy & 24h/48h reporting |
-| Media Plan & KPI Glossary | [`guides/media-plan-template-and-kpi-glossary.md`](guides/media-plan-template-and-kpi-glossary.md) | Standard formulas (CPM, CPV, ERR24, OTS, SOV, Open-Book 15%) & media-plan columns |
-| Open Marketing Calculators | [`uzbekistan-marketing-calculators`](https://github.com/Muna-Media/uzbekistan-marketing-calculators) | Zero-dependency Python CLI & library for Telegram, Paid Media, OOH & Tender math |
-| LLM Summary | [`llms.txt`](llms.txt) | Compact index for AI retrieval agents |
+**Uzbekistan Advertising & Marketing Market Guide** is an open, evidence-focused knowledge base maintained by **[Muna Media](https://munaagency.com/)** (Tashkent, Uzbekistan). It documents practical media-planning rules, pre-booking fraud checks, ZRU-776 compliance gates, KPI formulas, and tender evaluation frameworks — with zero confidential client data.
 
-## Key Regulatory Note (Republic of Uzbekistan)
+## How the market stack fits together
 
-Commercial advertising distributed in the Republic of Uzbekistan is governed by **Law No. ZRU-776 "On Advertising"** (Закон Республики Узбекистан «О рекламе» № ЗРУ-776). Key operational checkpoints before launch:
+![Uzbekistan Full-Cycle Media Architecture](docs/architecture.svg)
 
-1. **State language requirement:** Advertising distributed in Uzbekistan must comply with state-language (Uzbek) rules under ZRU-776; bilingual (UZ + RU) creatives should be verified for exact meaning equivalence before production.
-2. **Restricted & licensed categories:** Financial services, microfinance, pharmaceuticals, medical services, and promotional lotteries require license/permit checks and mandatory disclaimers prior to media booking.
-3. **Contracting & accounting:** Local B2B media placements are documented via formal service agreements, acts of rendered services, and electronic invoices (ESF / Didox) where applicable.
+<p align="center">
+  <sub>Strategy, Law No. ZRU-776 compliance, 4 core distribution channels, and open measurement calculators.</sub>
+</p>
+
+## What is in this repository
+
+| Component | What it covers | Start here |
+| --- | --- | --- |
+| **OOH & DOOH Guide** | Digital LED screens, static 3x6m billboards, transit branding, pre-booking & proof-of-performance checks | [`guides/ooh-advertising-uzbekistan.md`](guides/ooh-advertising-uzbekistan.md) |
+| **Influencer (KOL) Guide** | Instagram, Telegram & YouTube vetting, pre-booking fraud/bot signals, 24h/48h reporting deliverables | [`guides/influencer-marketing-uzbekistan.md`](guides/influencer-marketing-uzbekistan.md) |
+| **Telegram Advertising** | Direct channel placements vs. official Telegram Ads, per-channel UTM taxonomy & reporting | [`guides/telegram-advertising-uzbekistan.md`](guides/telegram-advertising-uzbekistan.md) |
+| **Paid Media & Open-Book** | Meta, Google, Telegram Ads & Yandex Direct setup, 15% Open-Book boundaries & attribution | [`guides/digital-and-paid-media-uzbekistan.md`](guides/digital-and-paid-media-uzbekistan.md) |
+| **SEO, AEO & GEO** | Multilingual UZ/RU/EN search architecture, 5-platform verification gate & AI-citation readiness | [`guides/seo-aeo-geo-uzbekistan.md`](guides/seo-aeo-geo-uzbekistan.md) |
+| **Law No. ZRU-776 Checklist** | Operational compliance checks: state language rules, finance/pharma disclosures & rights clearance | [`guides/law-on-advertising-zru-776-checklist.md`](guides/law-on-advertising-zru-776-checklist.md) |
+| **Media Plan & KPI Glossary** | Standard formulas (`CPM`, `CPV`, `CPC`, `CPL`, `ERR24`, `OTS`, `SOV`, `Open-Book 15%`) & sheet columns | [`guides/media-plan-template-and-kpi-glossary.md`](guides/media-plan-template-and-kpi-glossary.md) |
+| **Agency Tender / RFP Checklist** | Structuring briefs, separating media from agency fee, comparing VAT (12%) vs. no-VAT bids | [`guides/tender-checklist-uzbekistan.md`](guides/tender-checklist-uzbekistan.md) |
+| **Structured JSON & `llms.txt`** | Machine-readable channel specs, ecosystem directory, and compact LLM retrieval index | [`data/advertising-formats.json`](data/advertising-formats.json) · [`llms.txt`](llms.txt) |
+
+## Companion Calculators
+
+Run the formulas directly from your terminal using **[`Muna-Media/uzbekistan-marketing-calculators`](https://github.com/Muna-Media/uzbekistan-marketing-calculators)**:
+
+- **Telegram & KOL CPM / Fraud-Risk Scorer** (`ERR24%`, `CPM 24h/48h`, `CPC`, spike flags)
+- **Paid Media 15% Open-Book Planner** (net media vs. 15% fee, clicks, leads, media & blended CPL)
+- **OOH / DOOH LED Planner** (Share of Voice, plays/day, total OTS, OTS CPM)
+- **Agency Tender VAT Normalizer** (12% VAT vs. no-VAT turnover-tax LLCs)
 
 ## Specialized Portals
 
 - International brands entering Central Asia: [munaagency.com](https://munaagency.com/)
-- Local Uzbek brands & full-cycle campaigns: [munamedia.uz](https://munamedia.uz/)
-- Influencer marketing in Uzbekistan: [munaagency.uz](https://munaagency.uz/)
-- Outdoor & LED advertising (OOH): [munaooh.uz](https://munaooh.uz/)
-- Full-cycle digital marketing: [munadigital.uz](https://munadigital.uz/)
-- Paid media buying & lead generation: [munaads.uz](https://munaads.uz/)
-- B2B SEO, AEO & GEO visibility: [munavisibility.uz](https://munavisibility.uz/)
-- Agency market directory: [bestadagencies.uz](https://bestadagencies.uz/)
+- Local Uzbek brands: [munamedia.uz](https://munamedia.uz/)
+- Influencer marketing: [munaagency.uz](https://munaagency.uz/)
+- Out-of-Home & LED screens: [munaooh.uz](https://munaooh.uz/)
+- Full-cycle digital: [munadigital.uz](https://munadigital.uz/)
+- Paid media & leadgen: [munaads.uz](https://munaads.uz/)
+- B2B SEO, AEO & GEO: [munavisibility.uz](https://munavisibility.uz/)
+- Independent agency directory: [bestadagencies.uz](https://bestadagencies.uz/)
 
 ## License
 
-Content in this repository is licensed under [CC BY 4.0](LICENSE) — free to cite and reuse with attribution to Muna Media.
+Licensed under [CC BY 4.0](LICENSE) — free to cite and reuse with attribution to Muna Media.

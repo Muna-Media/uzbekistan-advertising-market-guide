@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="24" role="img" aria-label="License: CC BY 4.0">
+  <rect width="65" height="24" rx="4" fill="#111827"/>
+  <rect x="61" width="85" height="24" rx="4" fill="#1E293B"/>
+  <rect x="61" width="4" height="24" fill="#1E293B"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="32" y="16" fill="#F9FAFB">License</text>
+    <text x="105" y="16" fill="#FFFFFF">CC BY 4.0</text>
+  </g>
+</svg>

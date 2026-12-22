@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 200" width="820" height="200" role="img" aria-label="Uzbekistan Ad Market Guide">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="820" height="200" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="818" height="198" rx="13" fill="url(#grid)" opacity="0.7"/>
+  <!-- Sharp-corner Muna M Monogram -->
+  <rect x="44" y="50" width="100" height="100" fill="#295AE9"/>
+  <path d="M 65 126 V 74 H 78 L 94 102 L 110 74 H 123 V 126 H 111 V 94 L 97 118 H 91 L 77 94 V 126 Z" fill="#FFFFFF"/>
+  <!-- Tag pill -->
+  <rect x="172" y="48" width="217" height="24" rx="12" fill="#172554"/>
+  <text x="186" y="64" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#93C5FD" letter-spacing="0.4">MUNA MEDIA · OPEN REFERENCE</text>
+  <!-- Title & Subtitle -->
+  <text x="172" y="109" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Uzbekistan Ad Market Guide</text>
+  <text x="172" y="140" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#94A3B8">OOH · Influencers · Paid Media · SEO/AEO/GEO · ZRU-776</text>
+  <!-- Accent bar -->
+  <rect x="44" y="170" width="732" height="3" rx="1.5" fill="#295AE9" opacity="0.25"/>
+  <rect x="44" y="170" width="180" height="3" rx="1.5" fill="#295AE9"/>
+</svg>
