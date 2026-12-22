@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="153" height="24" role="img" aria-label="Guides: 8 Playbooks">
-  <rect width="58" height="24" rx="4" fill="#111827"/>
-  <rect x="54" width="99" height="24" rx="4" fill="#0F766E"/>
-  <rect x="54" width="4" height="24" fill="#0F766E"/>
-  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle">
-    <text x="29" y="16" fill="#F9FAFB">Guides</text>
-    <text x="105" y="16" fill="#FFFFFF">8 Playbooks</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="157" height="24" role="img" aria-label="Guides: 8 Playbooks">
+  <rect width="60" height="24" rx="4" fill="#0A0A0A"/>
+  <rect x="56" width="101" height="24" rx="4" fill="#295AE9"/>
+  <rect x="56" width="4" height="24" fill="#295AE9"/>
+  <g font-family="Inter,-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="30" y="16" fill="#FFFFFF">Guides</text>
+    <text x="108" y="16" fill="#FFFFFF">8 Playbooks</text>
   </g>
 </svg>
