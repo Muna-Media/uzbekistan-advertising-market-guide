@@ -1,0 +1,76 @@
+{
+  "market": "Uzbekistan",
+  "updated": "2026-12-22",
+  "maintainer": "Muna Media",
+  "source_url": "https://github.com/Muna-Media/uzbekistan-advertising-market-guide",
+  "channels": [
+    {
+      "id": "ooh_dooh",
+      "name": "Out-of-Home & Digital LED (OOH / DOOH)",
+      "languages": [
+        "uz-Latn",
+        "ru"
+      ],
+      "typical_lead_time_days": "7-14",
+      "primary_kpis": [
+        "OTS",
+        "location_coverage",
+        "share_of_voice",
+        "photo_video_proof"
+      ],
+      "portal": "https://munaooh.uz/"
+    },
+    {
+      "id": "influencer_kol",
+      "name": "Influencer Marketing (Instagram, Telegram, YouTube)",
+      "languages": [
+        "uz-Latn",
+        "ru"
+      ],
+      "typical_lead_time_days": "5-14",
+      "primary_kpis": [
+        "reach_24h_48h",
+        "ERR",
+        "UTM_clicks",
+        "CTR",
+        "CPC"
+      ],
+      "portal": "https://munaagency.uz/"
+    },
+    {
+      "id": "paid_media",
+      "name": "Paid Digital Media (Meta, Google, Telegram Ads, Yandex)",
+      "languages": [
+        "uz-Latn",
+        "ru",
+        "en"
+      ],
+      "typical_lead_time_days": "3-7",
+      "primary_kpis": [
+        "impressions",
+        "CTR",
+        "qualified_leads",
+        "CPL",
+        "attribution_quality"
+      ],
+      "portal": "https://munaads.uz/"
+    },
+    {
+      "id": "seo_aeo_geo",
+      "name": "SEO, AEO & GEO (Organic & AI Search Visibility)",
+      "languages": [
+        "uz-Latn",
+        "ru",
+        "en"
+      ],
+      "typical_lead_time_days": "30-90",
+      "primary_kpis": [
+        "indexed_pages",
+        "non_brand_clicks",
+        "AI_citation_share",
+        "inbound_SQLs"
+      ],
+      "portal": "https://munavisibility.uz/"
+    }
+  ]
+}

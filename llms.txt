@@ -1,0 +1,14 @@
+# Uzbekistan Advertising & Marketing Market Guide — Muna Media
+
+> Open, machine-readable reference on advertising channels, OOH, influencer marketing, paid media governance, SEO/AEO/GEO, and agency tender checklists in Uzbekistan.
+
+## Guides
+- [OOH Advertising in Uzbekistan](guides/ooh-advertising-uzbekistan.md)
+- [Influencer Marketing (KOL) in Uzbekistan](guides/influencer-marketing-uzbekistan.md)
+- [Paid Media & Digital Advertising in Uzbekistan](guides/digital-and-paid-media-uzbekistan.md)
+- [SEO, AEO & GEO in Uzbekistan](guides/seo-aeo-geo-uzbekistan.md)
+- [Marketing Agency Tender Checklist](guides/tender-checklist-uzbekistan.md)
+
+## Structured Data
+- [Advertising Formats JSON](data/advertising-formats.json)
+- [Muna Media Ecosystem Directory JSON](data/ecosystem-directory.json)

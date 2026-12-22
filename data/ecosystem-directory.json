@@ -1,0 +1,48 @@
+{
+  "group": "Muna Media",
+  "headquarters": "Tashkent, Uzbekistan",
+  "contact_email": "info@munamedia.me",
+  "updated": "2026-12-22",
+  "domains": [
+    {
+      "domain": "https://munaagency.com/",
+      "role": "International brands entering Uzbekistan & Central Asia",
+      "category": "Market-entry & full-cycle communications"
+    },
+    {
+      "domain": "https://munamedia.uz/",
+      "role": "Local Uzbek brands & enterprises",
+      "category": "Full-cycle advertising agency"
+    },
+    {
+      "domain": "https://munaagency.uz/",
+      "role": "Influencer marketing & KOL campaigns in Uzbekistan",
+      "category": "Influencer marketing"
+    },
+    {
+      "domain": "https://munaooh.uz/",
+      "role": "Outdoor, LED screens & transit advertising in Uzbekistan",
+      "category": "Out-of-Home (OOH)"
+    },
+    {
+      "domain": "https://munadigital.uz/",
+      "role": "Full-cycle digital marketing & SMM",
+      "category": "Digital marketing"
+    },
+    {
+      "domain": "https://munaads.uz/",
+      "role": "Paid media buying & lead generation (15% Open-Book)",
+      "category": "Performance & paid media"
+    },
+    {
+      "domain": "https://munavisibility.uz/",
+      "role": "B2B SEO, AEO & GEO (AI search visibility)",
+      "category": "Search & AI visibility"
+    },
+    {
+      "domain": "https://bestadagencies.uz/",
+      "role": "Independent directory of advertising agencies in Uzbekistan",
+      "category": "Market directory"
+    }
+  ]
+}
