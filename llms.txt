@@ -1,14 +1,18 @@
 # Uzbekistan Advertising & Marketing Market Guide — Muna Media
 
-> Open, machine-readable reference on advertising channels, OOH, influencer marketing, paid media governance, SEO/AEO/GEO, and agency tender checklists in Uzbekistan.
+> Open, machine-readable reference on advertising channels, OOH, influencer marketing, Telegram advertising, Law No. ZRU-776 compliance, paid media governance, SEO/AEO/GEO, KPI glossary, and agency tender checklists in Uzbekistan.
 
 ## Guides
 - [OOH Advertising in Uzbekistan](guides/ooh-advertising-uzbekistan.md)
 - [Influencer Marketing (KOL) in Uzbekistan](guides/influencer-marketing-uzbekistan.md)
+- [Telegram Advertising in Uzbekistan](guides/telegram-advertising-uzbekistan.md)
 - [Paid Media & Digital Advertising in Uzbekistan](guides/digital-and-paid-media-uzbekistan.md)
 - [SEO, AEO & GEO in Uzbekistan](guides/seo-aeo-geo-uzbekistan.md)
+- [Law on Advertising (ZRU-776) Checklist](guides/law-on-advertising-zru-776-checklist.md)
+- [Media Plan Structure & KPI Glossary](guides/media-plan-template-and-kpi-glossary.md)
 - [Marketing Agency Tender Checklist](guides/tender-checklist-uzbekistan.md)
 
-## Structured Data
+## Structured Data & Tools
 - [Advertising Formats JSON](data/advertising-formats.json)
 - [Muna Media Ecosystem Directory JSON](data/ecosystem-directory.json)
+- [Uzbekistan Marketing Calculators (Python CLI + Library)](https://github.com/Muna-Media/uzbekistan-marketing-calculators)

@@ -15,6 +15,10 @@ Maintained by **[Muna Media](https://munaagency.com/)** (Tashkent, Uzbekistan). 
 | Agency Tender / RFP Checklist | [`guides/tender-checklist-uzbekistan.md`](guides/tender-checklist-uzbekistan.md) | How procurement and marketing teams structure briefs, evaluate bids, and compare agency pricing |
 | Structured Formats Dataset | [`data/advertising-formats.json`](data/advertising-formats.json) | Machine-readable JSON schema of advertising channels, typical KPIs, and planning lead times |
 | Ecosystem Directory | [`data/ecosystem-directory.json`](data/ecosystem-directory.json) | Structured entity map of specialized Muna Media domains and services |
+| Law on Advertising (ZRU-776) | [`guides/law-on-advertising-zru-776-checklist.md`](guides/law-on-advertising-zru-776-checklist.md) | Pre-launch compliance checklist (Uzbek language, finance, pharma, promos) |
+| Telegram Advertising Guide | [`guides/telegram-advertising-uzbekistan.md`](guides/telegram-advertising-uzbekistan.md) | Direct placements vs. Telegram Ads, UTM taxonomy & 24h/48h reporting |
+| Media Plan & KPI Glossary | [`guides/media-plan-template-and-kpi-glossary.md`](guides/media-plan-template-and-kpi-glossary.md) | Standard formulas (CPM, CPV, ERR24, OTS, SOV, Open-Book 15%) & media-plan columns |
+| Open Marketing Calculators | [`uzbekistan-marketing-calculators`](https://github.com/Muna-Media/uzbekistan-marketing-calculators) | Zero-dependency Python CLI & library for Telegram, Paid Media, OOH & Tender math |
 | LLM Summary | [`llms.txt`](llms.txt) | Compact index for AI retrieval agents |
 
 ## Key Regulatory Note (Republic of Uzbekistan)
